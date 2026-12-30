@@ -21,12 +21,12 @@
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="414.3236184727361" height="8" fill="#3178c6"/>
-                    <rect mask="url(#languages-bar)" x="414.3236184727361" y="0" width="24.85671679823085" height="8" fill="#f1e05a"/>
-                    <rect mask="url(#languages-bar)" x="439.1803352709669" y="0" width="14.949484787299568" height="8" fill="#fcb32c"/>
-                    <rect mask="url(#languages-bar)" x="454.1298200582665" y="0" width="4.9846797486278325" height="8" fill="#336790"/>
-                    <rect mask="url(#languages-bar)" x="459.11449980689434" y="0" width="0.8009007078342382" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="459.9154005147286" y="0" width="0.0845994852714692" height="8" fill="#F05138"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="414.9696036394542" height="8" fill="#3178c6"/>
+                    <rect mask="url(#languages-bar)" x="414.9696036394542" y="0" width="24.68406129741324" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="439.6536649368674" y="0" width="14.60920240919617" height="8" fill="#fcb32c"/>
+                    <rect mask="url(#languages-bar)" x="454.2628673460636" y="0" width="4.871217732840644" height="8" fill="#336790"/>
+                    <rect mask="url(#languages-bar)" x="459.13408507890426" y="0" width="0.7826704877722024" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="459.91675556667644" y="0" width="0.083244433323575" height="8" fill="#F05138"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -38,8 +38,8 @@
                                 TypeScript
                             </div>
                             <small>
-                                <div>24.8 MB</div>
-                                <div>90.07%</div>
+                                <div>25.4 MB</div>
+                                <div>90.21%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -51,7 +51,7 @@
                             </div>
                             <small>
                                 <div>896 kB</div>
-                                <div>3.25%</div>
+                                <div>3.18%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -76,8 +76,8 @@
                                 JavaScript
                             </div>
                             <small>
-                                <div>1.49 MB</div>
-                                <div>5.4%</div>
+                                <div>1.51 MB</div>
+                                <div>5.37%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -89,7 +89,7 @@
                             </div>
                             <small>
                                 <div>298 kB</div>
-                                <div>1.08%</div>
+                                <div>1.06%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -100,7 +100,7 @@
                                 Swift
                             </div>
                             <small>
-                                <div>5.07 kB</div>
+                                <div>5.11 kB</div>
                                 <div>0.02%</div>
                             </small>
                         </div>
